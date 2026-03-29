@@ -6,6 +6,10 @@ A Model Context Protocol (MCP) server that provides access to the Rijksmuseum's 
 
 <a href="https://glama.ai/mcp/servers/4rmiexp64y"><img width="380" height="200" src="https://glama.ai/mcp/servers/4rmiexp64y/badge" alt="Rijksmuseum Server MCP server" /></a>
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/r-huijts-rijksmuseum-mcp).
+
 ## Features
 
 The server provides several tools for interacting with the Rijksmuseum's collection:
